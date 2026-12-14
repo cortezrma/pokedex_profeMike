@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pokédex del Profe Mike</title>
+<meta name="description" content="Una Pokédex gratis hecha de módulos: Pokédex GO, fichas de cada Pokémon y lo que venga. Funciona en el navegador, sin cuenta.">
+<link rel="stylesheet" href="pokedex.css">
+</head>
+<body>
+<div class="pokedex">
+  <header class="tapa">
+    <div class="lente"><span></span></div>
+    <div class="focos"><i class="f-rojo"></i><i class="f-amarillo"></i><i class="f-verde"></i></div>
+    <div class="marca"><b>POKÉDEX</b><small>del Profe Mike</small></div>
+  </header>
+
+  <div class="cuerpo">
+    <main class="marco">
+      <div class="marco-arriba"><i></i><i></i></div>
+      <div class="pantalla">
+        <section id="inicio" class="inicio">
+          <h1>¡Bienvenido a tu Pokédex!</h1>
+          <p class="tenue">Cada apartado es un módulo. Toca uno para abrirlo.</p>
+          <div class="tarjetas" id="tarjetas"></div>
+          <p class="vacio" id="sin-modulos" hidden>Todavía no tienes módulos. Ve a <a href="#descargar">⬇ Descargar módulos</a> y escoge los que quieras.</p>
+        </section>
+
+        <section id="descargar" class="inicio" hidden>
+          <h1>⬇ Descargar módulos</h1>
+          <p class="tenue">Todos los módulos de la Pokédex, con su repo. Bájalos gratis y pégalos en tu carpeta <code>modulos</code>.</p>
+          <div class="catalogo" id="catalogo"></div>
+
+          <details class="ayuda" id="ayuda" open>
+            <summary>¿Cómo instalo un módulo?</summary>
+            <ol>
+              <li>Toca <b>Descargar</b> y descomprime el archivo.</li>
+              <li>Pega su carpeta dentro de la carpeta <code>modulos</code> de tu Pokédex.</li>
+              <li>Vuelve a cargar la página (<b>F5</b>) y aparece como apartado.</li>
+            </ol>
+            <p class="tenue">Si no quieres bajar nada, usa <b>En línea</b>: se abre aquí mismo, desde internet.</p>
+          </details>
+
+          <form class="extra" id="extra">
+            <label for="extra-carpeta">¿Tienes un módulo que no está en la lista? Escribe el nombre de su carpeta:</label>
+            <div class="fila">
+              <input id="extra-carpeta" placeholder="ej. mi-modulo" autocomplete="off" spellcheck="false">
+              <button class="btn">Agregar</button>
+            </div>
+            <small id="extra-msg" class="tenue"></small>
+          </form>
+        </section>
+        <iframe id="vista" title="Módulo" hidden></iframe>
+      </div>
+      <div class="marco-abajo"><i class="led"></i><span class="bocina"><i></i><i></i><i></i><i></i></span></div>
+    </main>
+
+    <aside class="botonera">
+      <button class="tecla tecla-inicio" id="tecla-inicio">🏠<span>Inicio</span></button>
+      <nav class="teclas" id="teclas"></nav>
+      <button class="tecla tecla-descargar" id="tecla-descargar">⬇<span>Descargar módulos</span></button>
+      <div class="lcd" id="lcd">Cargando módulos…</div>
+      <div class="adorno"><div class="cruceta"><i></i><i></i></div><div class="botones-ab"><i></i><i></i></div></div>
+    </aside>
+  </div>
+
+  <footer>Proyecto de fans, gratis y sin fines de lucro. No está afiliado con Nintendo, Game Freak, The Pokémon Company ni Niantic.
+    Pokémon y sus nombres son marcas de sus dueños.</footer>
+</div>
+
+<dialog id="instalar" class="instalar">
+  <h2>Instalar <span id="i-nombre"></span></h2>
+  <div class="paso"><b>Opción fácil: un comando</b>
+    <ol>
+      <li>Copia este comando.</li>
+      <li>Abre <b>PowerShell</b> (busca "PowerShell" en el menú Inicio), pégalo y presiona <b>Enter</b>.</li>
+      <li>Regresa aquí y toca <b>Ya lo instalé</b>.</li>
+    </ol>
+    <pre id="i-comando"></pre>
+    <button class="btn principal" id="i-copiar">📋 Copiar comando</button>
+    <p class="tenue">Baja el módulo de su repo y lo pone en <code id="i-carpeta"></code>. No necesitas el ZIP que descargaste.</p>
+  </div>
+  <div class="paso"><b>O con el ZIP que descargaste</b>
+    <ol>
+      <li>Haz clic derecho en el ZIP (está en Descargas) → <b>Extraer todo</b>.</li>
+      <li>Abre la carpeta y haz doble clic en <b>instalar.bat</b>. Si Windows avisa, toca <b>Más información → Ejecutar de todas formas</b>.</li>
+    </ol>
+  </div>
+  <p class="tenue">Funciona en Windows. En celular o Mac usa el botón <b>En línea</b>.</p>
+  <div class="t-botones"><button class="btn principal" id="i-listo">✓ Ya lo instalé</button><button class="btn" id="i-cerrar">Cerrar</button></div>
+</dialog>
+
+<script src="catalogo.js"></script>
+<script src="pokedex.js"></script>
+</body>
+</html>

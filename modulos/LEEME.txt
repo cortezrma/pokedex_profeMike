@@ -1,0 +1,8 @@
+Aquí van los módulos de tu Pokédex.
+
+1. Descarga un módulo (botón "Descargar" en la Pokédex) y descomprímelo.
+2. Pega su carpeta aquí, dentro de "modulos". Ejemplo: modulos/pokedex-go/
+   (Si se llama "pokedex-go-main" también funciona.)
+3. Vuelve a cargar la Pokédex (F5) y aparece como apartado.
+
+Cada módulo trae un archivo modulo.js que le dice a la Pokédex su nombre, su ícono y qué página abrir.

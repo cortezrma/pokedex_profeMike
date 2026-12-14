@@ -1,0 +1,5 @@
+# Los módulos son repos aparte: cada quien pega los suyos aquí.
+modulos/*
+!modulos/LEEME.txt
+.DS_Store
+Thumbs.db
