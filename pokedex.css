@@ -134,3 +134,4 @@ footer { color: #ffd9de; font-size: 12px; text-align: center; padding: 12px 10px
 .instalar ol { margin: 8px 0; padding-left: 22px; } .instalar li { margin: 4px 0; }
 .instalar pre { background: #000; color: #9bd36b; border-radius: 8px; padding: 10px; white-space: pre-wrap; word-break: break-all; font-size: 12px; margin: 8px 0; }
 .instalar p { margin: 8px 0 0; font-size: 13px; }
+.ayuda a { color: var(--acento); }
