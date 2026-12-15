@@ -35,6 +35,10 @@ Pokedex.registrar({
 
 Si no está en la lista oficial (`catalogo.js`), escribe el nombre de su carpeta en la pantalla de inicio de la Pokédex.
 
+## Apoya al creador
+
+Es gratis y lo seguirá siendo. Si te sirve, puedes invitarme un café en [Ko-fi](https://ko-fi.com/profemike) ☕
+
 ## Aviso
 
 Proyecto de fans, gratis y sin fines de lucro. No está afiliado con Nintendo, Game Freak, The Pokémon Company ni Niantic. Pokémon y sus nombres son marcas de sus dueños.
