@@ -8,4 +8,7 @@ window.CATALOGO = [
   { carpeta: "pokedex-go", nombre: "Pokédex GO", icono: "🍀", color: "#22c55e",
     descripcion: "Lleva la cuenta de tus Pokémon en GO: con suerte, shiny, oscuros, purificados y 100% IVs.",
     repo: "https://github.com/cortezrma/pokedex-go", web: "https://cortezrma.github.io/pokedex-go/" },
+  { carpeta: "pokedex-sudoku", nombre: "Sudoku", icono: "🧩", color: "#f59e0b",
+    descripcion: "Sudoku sin números: 9 Pokémon, uno de cada tipo, que tú eliges.",
+    repo: "https://github.com/cortezrma/pokedex-sudoku", web: "https://cortezrma.github.io/pokedex-sudoku/" },
 ];
