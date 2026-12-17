@@ -11,4 +11,7 @@ window.CATALOGO = [
   { carpeta: "pokedex-sudoku", nombre: "Sudoku", icono: "🧩", color: "#f59e0b",
     descripcion: "Sudoku sin números: 9 Pokémon, uno de cada tipo, que tú eliges.",
     repo: "https://github.com/cortezrma/pokedex-sudoku", web: "https://cortezrma.github.io/pokedex-sudoku/" },
+  { carpeta: "pokedex-sala-lectura", nombre: "Sala de lectura", icono: "📚", color: "#8b7cf6",
+    descripcion: "Revisa, aprueba y escucha guiones con voces y avatares que tú eliges.",
+    repo: "https://github.com/cortezrma/pokedex-sala-lectura", web: "https://cortezrma.github.io/pokedex-sala-lectura/" },
 ];
