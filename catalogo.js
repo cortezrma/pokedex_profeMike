@@ -11,4 +11,7 @@ window.CATALOGO = [
   { carpeta: "pokedex-sudoku", nombre: "Sudoku", icono: "🧩", color: "#f59e0b",
     descripcion: "Sudoku sin números: 9 Pokémon, uno de cada tipo, que tú eliges.",
     repo: "https://github.com/cortezrma/pokedex-sudoku", web: "https://cortezrma.github.io/pokedex-sudoku/" },
+  { carpeta: "pokedex-batalla", nombre: "Batalla de entrenadores", icono: "⚔️", color: "#ef4444",
+    descripcion: "Juego para lives: el público tapea, crea su entrenador de 16 bits y pelea con 3 Pokémon.",
+    repo: "https://github.com/cortezrma/pokedex-batalla", web: "https://cortezrma.github.io/pokedex-batalla/" },
 ];

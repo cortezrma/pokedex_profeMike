@@ -9,6 +9,7 @@ Una Pokédex gratis hecha de **módulos**. Cada apartado es un repo aparte: baja
 | 📖 Fichas | Busca cualquier Pokémon y mira su ficha | [pokedex-fichas](https://github.com/cortezrma/pokedex-fichas) |
 | 🍀 Pokédex GO | Lleva la cuenta de tus Pokémon en GO (con suerte, shiny, 100% IVs…) | [pokedex-go](https://github.com/cortezrma/pokedex-go) |
 | 🧩 Sudoku | Sudoku sin números: 9 Pokémon, uno de cada tipo, que tú eliges | [pokedex-sudoku](https://github.com/cortezrma/pokedex-sudoku) |
+| ⚔️ Batalla de entrenadores | Juego para lives: el público tapea, crea su entrenador y pelea con 3 Pokémon | [pokedex-batalla](https://github.com/cortezrma/pokedex-batalla) |
 
 ## Instalar (Windows)
 
